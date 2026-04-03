@@ -1,6 +1,5 @@
-import 'rpg_game.dart';
+import 'package:dart_lesseonnn_1/dart_lesseonnn_1.dart' as dart_lesseonnn_1;
 
-void main() {
-  RpgGame.startGame();
+void main(List<String> arguments) {
+  print('Hello world: ${dart_lesseonnn_1.calculate()}!');
 }
-
