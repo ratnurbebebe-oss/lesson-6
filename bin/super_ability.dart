@@ -6,4 +6,5 @@ enum SuperAbility {
   evasion,
   resurrect,
   none,
+  
 }

@@ -15,11 +15,12 @@ class RpgGame {
     Berserk berserk = Berserk(260, 15, 'Overlord');
     Medic doc = Medic(250, 5, 'Pirat', 15);
     Medic assistant = Medic(300, 5, 'Junior', 5);
-    Golem golem = Golem(1000, 5, "tini");
+    Golem golem = Golem(500, 5, "tini");
     Lucky lucky=Lucky(200, 10, "djeky");
     Witcher witcher=Witcher(220, 5, "nikita");
     Reaper reaper =Reaper (180, 15, "WOLL DJIN");
-    List<Hero> heroes = [warrior1, doc, warrior2, magic, berserk, assistant,golem,lucky,witcher];
+    Ludoman ludoman=Ludoman(250, 10, "Azino777");
+    List<Hero> heroes = [warrior1, doc, warrior2, magic, berserk, assistant,golem,lucky,witcher, ludoman,];
     _showStatus(boss, heroes);
 
     while (!_isGameOver(boss, heroes)) {

@@ -132,3 +132,29 @@ class Reaper extends Hero {
     print('Reaper $name hits $damageToBoss damage (x$multiplier multiplier)!');
   }
 }
+class Ludoman extends Hero{
+Ludoman(int health, int damage, String name,)
+:super (health, damage, name, SuperAbility.none);
+@override
+void applySuperPower (Boss boss, List<Hero> heroes ){
+  if (!isAlive()) return;
+  int dice1=RpgGame.random.nextInt(6)+1;
+  int dice2=RpgGame.random.nextInt(6)+1;
+  print('ludoman $name rolled $dice1 and $dice2');
+  if (dice1==dice2){
+    int damageToBoss=dice1*dice2;
+    boss.health-=damageToBoss;
+  print('lucky! Ludoman deals $damageToBoss damage to boss !');
+   }else{
+    List<Hero>alivHeroes=
+    heroes.where((h)=> h.isAlive() && h !=this).toList();
+    if(alivHeroes.isEmpty) return;
+     Hero randomhero=
+     alivHeroes[RpgGame.random.nextInt(alivHeroes.length)];
+     int  damageToHero=dice1+dice2;
+randomhero.health-=damageToHero;
+print('Unluky! Ludoman this teammate ${randomhero.name} for $damageToHero damage !');
+
+   }
+}
+}
